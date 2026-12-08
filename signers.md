@@ -31,4 +31,5 @@
 - [Voice Inbox](https://voiceinbox.com/): .md, git
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
 - [Writer Computer](https://writer.computer/): .md
+- [WritrPro](https://www.writrpro.com/): .md, mcp
 - [Yap](https://yap.tools/): mcp
